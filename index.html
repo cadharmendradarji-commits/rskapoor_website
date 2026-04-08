@@ -1,0 +1,564 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rakesh S Kapoor & Co. | Chartered Accountants | Mumbai</title>
+<meta name="description" content="Rakesh S Kapoor & Co., Chartered Accountants – Established 2007. Professional accounting, auditing, taxation, and advisory services. Head Office: Mumbai. Branch: Jaipur.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  :root{
+    --navy:#1a2744;
+    --navy-light:#243460;
+    --gold:#b8962e;
+    --gold-light:#d4b45a;
+    --cream:#f8f6f1;
+    --off-white:#f0ede6;
+    --text:#1a1a1a;
+    --text-muted:#5a5a5a;
+    --border:#e0dbd0;
+    --white:#ffffff;
+  }
+  html{scroll-behavior:smooth}
+  body{font-family:'DM Sans',sans-serif;color:var(--text);background:var(--white);font-size:15px;line-height:1.7}
+  h1,h2,h3,h4{font-family:'Cormorant Garamond',serif;font-weight:500;line-height:1.2}
+
+  /* ── HEADER ── */
+  .site-header{background:var(--white);border-bottom:1px solid var(--border);position:sticky;top:0;z-index:100;padding:0 2rem}
+  .header-inner{max-width:1100px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;height:70px}
+  .logo-block{display:flex;align-items:center;gap:14px;text-decoration:none}
+  .logo-icon{width:46px;height:46px;background:var(--navy);border-radius:5px;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+  .logo-icon svg{width:26px;height:26px}
+  .logo-text{display:flex;flex-direction:column;line-height:1.15}
+  .logo-name{font-family:'Cormorant Garamond',serif;font-size:18px;font-weight:600;color:var(--navy);letter-spacing:0.3px}
+  .logo-sub{font-size:10px;color:var(--gold);letter-spacing:2px;text-transform:uppercase;font-weight:500}
+  nav{display:flex;gap:2px}
+  nav a{font-size:13px;color:var(--text-muted);text-decoration:none;padding:7px 14px;border-radius:4px;transition:color 0.2s,background 0.2s;letter-spacing:0.3px}
+  nav a:hover,nav a.active{color:var(--navy);background:var(--cream)}
+  nav a.active{font-weight:500}
+
+  /* ── HERO ── */
+  .hero{background:var(--navy);padding:88px 2rem;position:relative;overflow:hidden}
+  .hero::before{content:'';position:absolute;right:-100px;top:-100px;width:500px;height:500px;background:radial-gradient(circle,rgba(184,150,46,0.06) 0%,transparent 70%);pointer-events:none}
+  .hero-inner{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+  .hero-badge{display:inline-flex;align-items:center;gap:8px;background:rgba(184,150,46,0.15);border:1px solid rgba(184,150,46,0.3);border-radius:20px;padding:5px 16px;margin-bottom:22px}
+  .hero-badge span{font-size:11px;color:var(--gold-light);letter-spacing:2px;text-transform:uppercase;font-weight:500}
+  .hero h1{font-size:48px;color:var(--white);margin-bottom:8px;letter-spacing:-0.5px}
+  .hero-sub{font-size:13px;color:var(--gold-light);letter-spacing:2.5px;text-transform:uppercase;margin-bottom:22px;font-family:'DM Sans',sans-serif;font-weight:400}
+  .hero-desc{font-size:15px;color:rgba(255,255,255,0.68);line-height:1.85;margin-bottom:34px;max-width:440px}
+  .hero-cta{display:flex;gap:12px;flex-wrap:wrap}
+  .btn-primary{background:var(--gold);color:var(--navy);padding:12px 26px;border-radius:4px;font-size:13px;font-weight:500;text-decoration:none;letter-spacing:0.5px;transition:background 0.2s;border:none;cursor:pointer;display:inline-block}
+  .btn-primary:hover{background:var(--gold-light)}
+  .btn-outline{background:transparent;color:var(--white);padding:12px 26px;border-radius:4px;font-size:13px;font-weight:400;text-decoration:none;letter-spacing:0.5px;border:1px solid rgba(255,255,255,0.3);transition:border-color 0.2s,background 0.2s;display:inline-block}
+  .btn-outline:hover{border-color:rgba(255,255,255,0.6);background:rgba(255,255,255,0.05)}
+  .hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:rgba(255,255,255,0.1);border:1px solid rgba(255,255,255,0.1);border-radius:8px;overflow:hidden;margin-bottom:16px}
+  .stat-box{background:rgba(26,39,68,0.7);padding:26px 16px;text-align:center}
+  .stat-num{font-family:'Cormorant Garamond',serif;font-size:38px;color:var(--gold-light);font-weight:600;line-height:1}
+  .stat-label{font-size:11px;color:rgba(255,255,255,0.45);margin-top:6px;letter-spacing:1px;text-transform:uppercase}
+  .offices-box{background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.1);border-radius:8px;padding:22px 26px}
+  .offices-label{font-size:11px;color:rgba(255,255,255,0.4);letter-spacing:1.5px;text-transform:uppercase;margin-bottom:14px}
+  .office-row{display:flex;gap:10px;align-items:flex-start;margin-bottom:14px}
+  .office-row:last-child{margin-bottom:0}
+  .office-dot{width:7px;height:7px;border-radius:50%;margin-top:6px;flex-shrink:0}
+  .office-name{font-size:13px;color:rgba(255,255,255,0.82);font-weight:500}
+  .office-addr{font-size:12px;color:rgba(255,255,255,0.42);margin-top:2px}
+
+  /* ── SECTIONS ── */
+  .section{padding:80px 2rem}
+  .section-inner{max-width:1100px;margin:0 auto}
+  .section-label{font-size:11px;color:var(--gold);letter-spacing:2.5px;text-transform:uppercase;margin-bottom:10px;font-weight:500}
+  .section-title{font-size:36px;color:var(--navy);margin-bottom:16px}
+  .section-divider{width:48px;height:2px;background:var(--gold);margin-bottom:36px}
+
+  /* ── ABOUT ── */
+  .about-grid{display:grid;grid-template-columns:1fr 420px;gap:60px;align-items:start}
+  .about-text p{color:var(--text-muted);line-height:1.9;margin-bottom:18px;font-size:15px}
+  .about-text p:last-child{margin-bottom:0}
+  .about-aside{background:var(--cream);border:1px solid var(--border);border-radius:8px;padding:30px}
+  .aside-title{font-family:'Cormorant Garamond',serif;font-size:21px;color:var(--navy);margin-bottom:22px;padding-bottom:12px;border-bottom:1px solid var(--border)}
+  .detail-row{display:flex;gap:14px;padding:10px 0;border-bottom:1px solid var(--border);font-size:13.5px}
+  .detail-row:last-child{border-bottom:none;padding-bottom:0}
+  .detail-label{color:var(--text-muted);min-width:108px;flex-shrink:0;font-size:13px}
+  .detail-value{color:var(--text);font-weight:500}
+  .detail-value a{color:var(--navy);text-decoration:none}
+  .detail-value a:hover{color:var(--gold)}
+
+  /* ── SERVICES ── */
+  .services-bg{background:var(--cream)}
+  .services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  .service-card{background:var(--white);border:1px solid var(--border);border-radius:6px;padding:26px;position:relative;overflow:hidden;transition:border-color 0.25s,box-shadow 0.25s}
+  .service-card:hover{border-color:var(--gold);box-shadow:0 4px 20px rgba(26,39,68,0.07)}
+  .service-card::before{content:'';position:absolute;top:0;left:0;width:3px;height:100%;background:var(--navy);transition:background 0.25s}
+  .service-card:hover::before{background:var(--gold)}
+  .service-icon{width:38px;height:38px;background:var(--cream);border-radius:6px;display:flex;align-items:center;justify-content:center;margin-bottom:16px;font-size:17px}
+  .service-title{font-family:'Cormorant Garamond',serif;font-size:19px;color:var(--navy);margin-bottom:10px;font-weight:500}
+  .service-items{list-style:none;padding:0}
+  .service-items li{font-size:13px;color:var(--text-muted);padding:3px 0 3px 14px;position:relative;line-height:1.5}
+  .service-items li::before{content:'–';position:absolute;left:0;color:var(--gold)}
+
+  /* ── TEAM ── */
+  .team-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+  .team-card{background:var(--white);border:1px solid var(--border);border-radius:8px;overflow:hidden;transition:box-shadow 0.25s}
+  .team-card:hover{box-shadow:0 6px 24px rgba(26,39,68,0.09)}
+  .team-card-top{background:var(--navy);padding:30px 26px 22px}
+  .team-card.staff .team-card-top{background:var(--off-white);border-bottom:1px solid var(--border)}
+  .team-avatar{width:58px;height:58px;background:rgba(184,150,46,0.18);border:2px solid var(--gold);border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:'Cormorant Garamond',serif;font-size:20px;font-weight:600;color:var(--gold-light);margin-bottom:16px}
+  .team-card.staff .team-avatar{background:var(--white);border-color:var(--border);color:var(--navy)}
+  .team-name{font-family:'Cormorant Garamond',serif;font-size:21px;color:var(--white);font-weight:600;margin-bottom:4px}
+  .team-card.staff .team-name{color:var(--navy)}
+  .team-qual{font-size:12px;color:var(--gold-light);letter-spacing:0.4px;line-height:1.5}
+  .team-card.staff .team-qual{color:var(--gold)}
+  .team-body{padding:22px 26px}
+  .team-exp{font-size:13px;color:var(--text-muted);line-height:1.75}
+  .team-tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:16px}
+  .tag{font-size:11px;background:var(--cream);border:1px solid var(--border);color:var(--text-muted);padding:3px 10px;border-radius:20px;letter-spacing:0.3px}
+
+  /* ── CONTACT ── */
+  .contact-bg{background:var(--navy)}
+  .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:52px}
+  .contact-card{background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.12);border-radius:8px;padding:30px}
+  .contact-badge{display:inline-block;font-size:10px;color:var(--gold-light);letter-spacing:2px;text-transform:uppercase;margin-bottom:18px;font-weight:500;border-bottom:1px solid rgba(184,150,46,0.3);padding-bottom:10px;width:100%}
+  .contact-office{font-family:'Cormorant Garamond',serif;font-size:24px;color:var(--white);margin-bottom:18px}
+  .contact-item{display:flex;gap:13px;margin-bottom:14px;font-size:13.5px;align-items:flex-start}
+  .contact-item:last-child{margin-bottom:0}
+  .c-icon{width:18px;height:18px;flex-shrink:0;margin-top:3px;opacity:0.55;fill:white}
+  .contact-item-text{color:rgba(255,255,255,0.72);line-height:1.6}
+  .contact-item-text a{color:rgba(255,255,255,0.72);text-decoration:none;transition:color 0.2s}
+  .contact-item-text a:hover{color:var(--gold-light)}
+
+  /* ── FRN STRIP ── */
+  .frn-strip{background:var(--cream);border-top:1px solid var(--border);padding:12px 2rem;text-align:center;font-size:12px;color:var(--text-muted);letter-spacing:0.6px}
+
+  /* ── FOOTER ── */
+  .footer{background:var(--navy);border-top:1px solid rgba(255,255,255,0.08);padding:22px 2rem}
+  .footer-inner{max-width:1100px;margin:0 auto;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+  .footer-text{font-size:12px;color:rgba(255,255,255,0.38);letter-spacing:0.3px}
+  .footer-links{display:flex;gap:22px}
+  .footer-links a{font-size:12px;color:rgba(255,255,255,0.38);text-decoration:none;transition:color 0.2s}
+  .footer-links a:hover{color:rgba(255,255,255,0.75)}
+
+  /* ── RESPONSIVE ── */
+  @media(max-width:900px){
+    .hero-inner{grid-template-columns:1fr;gap:40px}
+    .hero h1{font-size:36px}
+    .about-grid{grid-template-columns:1fr}
+    .services-grid{grid-template-columns:repeat(2,1fr)}
+    .team-grid{grid-template-columns:repeat(2,1fr)}
+    .contact-grid{grid-template-columns:1fr}
+  }
+  @media(max-width:600px){
+    nav{display:none}
+    .hero{padding:60px 1.5rem}
+    .section{padding:56px 1.5rem}
+    .services-grid,.team-grid{grid-template-columns:1fr}
+    .hero-stats{grid-template-columns:repeat(3,1fr)}
+    .footer-inner{flex-direction:column;align-items:flex-start;gap:10px}
+  }
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="site-header">
+  <div class="header-inner">
+    <a href="#home" class="logo-block">
+      <div class="logo-icon">
+        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M12 2L3 7v10l9 5 9-5V7L12 2z" stroke="#b8962e" stroke-width="1.5" fill="none"/>
+          <path d="M12 2v20M3 7l9 5 9-5" stroke="#b8962e" stroke-width="1" opacity="0.5"/>
+        </svg>
+      </div>
+      <div class="logo-text">
+        <span class="logo-name">Rakesh S Kapoor &amp; Co.</span>
+        <span class="logo-sub">Chartered Accountants</span>
+      </div>
+    </a>
+    <nav id="main-nav">
+      <a href="#about" class="active">About</a>
+      <a href="#services">Services</a>
+      <a href="#team">Team</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-inner">
+    <div>
+      <div class="hero-badge"><span>Established 2007 &nbsp;&middot;&nbsp; Mumbai &amp; Jaipur</span></div>
+      <h1>Rakesh S Kapoor<br>&amp; Co.</h1>
+      <p class="hero-sub">Chartered Accountants</p>
+      <p class="hero-desc">A professionally managed firm providing accounting, auditing, taxation, financial advisory, and compliance services to clients across India and abroad.</p>
+      <div class="hero-cta">
+        <a href="#contact" class="btn-primary">Get in touch</a>
+        <a href="#services" class="btn-outline">Our services</a>
+      </div>
+    </div>
+    <div>
+      <div class="hero-stats">
+        <div class="stat-box">
+          <div class="stat-num">17+</div>
+          <div class="stat-label">Years of practice</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-num">2</div>
+          <div class="stat-label">Office locations</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-num">12+</div>
+          <div class="stat-label">Professionals</div>
+        </div>
+      </div>
+      <div class="offices-box">
+        <p class="offices-label">Our offices</p>
+        <div class="office-row">
+          <div class="office-dot" style="background:var(--gold)"></div>
+          <div>
+            <p class="office-name">Mumbai &mdash; Head Office</p>
+            <p class="office-addr">Rustomzee Eaze Zone, Malad West, Mumbai &ndash; 400 064</p>
+          </div>
+        </div>
+        <div class="office-row">
+          <div class="office-dot" style="background:rgba(184,150,46,0.45)"></div>
+          <div>
+            <p class="office-name">Jaipur &mdash; Branch Office</p>
+            <p class="office-addr">Devi Nagar, New Sanganer Road, Sodala, Jaipur &ndash; 302 019</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="section" id="about">
+  <div class="section-inner">
+    <p class="section-label">Who we are</p>
+    <h2 class="section-title">About the firm</h2>
+    <div class="section-divider"></div>
+    <div class="about-grid">
+      <div class="about-text">
+        <p>Rakesh S Kapoor &amp; Co. is a professionally managed firm of Chartered Accountants, established in 2007, providing a wide spectrum of accounting, auditing, taxation, financial advisory, and compliance services to clients in India and abroad.</p>
+        <p>The firm serves clients across diverse sectors including Banking &amp; Finance, Infrastructure, Entertainment, Hospitality, Telecom, and Transport industries, bringing focused expertise to each engagement.</p>
+        <p>Our team comprises dedicated and experienced professionals — Chartered Accountants, a Company Secretary, and specialist Consultants — committed to providing end-to-end services with depth of knowledge and practical experience in audit, taxation, regulatory compliance, and related business matters.</p>
+        <p>With offices in Mumbai (Head Office) and Jaipur (Branch), the firm is well positioned to serve clients across India, combining the depth of a specialised boutique practice with the reach of a multi-location firm.</p>
+      </div>
+      <div>
+        <div class="about-aside">
+          <div class="aside-title">Firm details</div>
+          <div class="detail-row">
+            <span class="detail-label">Established</span>
+            <span class="detail-value">2007</span>
+          </div>
+          <div class="detail-row">
+            <span class="detail-label">FRN</span>
+            <span class="detail-value">0326369E</span>
+          </div>
+          <div class="detail-row">
+            <span class="detail-label">UCN</span>
+            <span class="detail-value">0890559</span>
+          </div>
+          <div class="detail-row">
+            <span class="detail-label">Partners</span>
+            <span class="detail-value">2 (Two)</span>
+          </div>
+          <div class="detail-row">
+            <span class="detail-label">Qualified CAs</span>
+            <span class="detail-value">2 (Two)</span>
+          </div>
+          <div class="detail-row">
+            <span class="detail-label">Support Staff</span>
+            <span class="detail-value">8 (Eight)</span>
+          </div>
+          <div class="detail-row">
+            <span class="detail-label">Head Office</span>
+            <span class="detail-value">Malad West, Mumbai</span>
+          </div>
+          <div class="detail-row">
+            <span class="detail-label">Branch Office</span>
+            <span class="detail-value">Sodala, Jaipur</span>
+          </div>
+          <div class="detail-row">
+            <span class="detail-label">Email</span>
+            <span class="detail-value"><a href="mailto:office@rskapoor.in">office@rskapoor.in</a></span>
+          </div>
+          <div class="detail-row">
+            <span class="detail-label">Website</span>
+            <span class="detail-value"><a href="http://www.rskapoor.in" target="_blank">www.rskapoor.in</a></span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="section services-bg" id="services">
+  <div class="section-inner">
+    <p class="section-label">What we do</p>
+    <h2 class="section-title">Professional services</h2>
+    <div class="section-divider"></div>
+    <div class="services-grid">
+
+      <div class="service-card">
+        <div class="service-icon">&#128203;</div>
+        <div class="service-title">Audit &amp; Assurance</div>
+        <ul class="service-items">
+          <li>Statutory Audit</li>
+          <li>Tax Audit</li>
+          <li>Internal Audit</li>
+          <li>Stock Audit</li>
+          <li>Special Audit</li>
+          <li>Information System (IS) Audit</li>
+          <li>Concurrent Bank Audit</li>
+        </ul>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon">&#128200;</div>
+        <div class="service-title">Taxation</div>
+        <ul class="service-items">
+          <li>Direct Tax Advisory &amp; Compliance</li>
+          <li>Indirect Tax / GST Compliance</li>
+          <li>International Taxation</li>
+          <li>Transfer Pricing</li>
+          <li>Tax Litigation &amp; Representation</li>
+          <li>Professional Tax Compliance</li>
+        </ul>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon">&#127963;</div>
+        <div class="service-title">Advisory &amp; Regulatory</div>
+        <ul class="service-items">
+          <li>Financial Advisory</li>
+          <li>FEMA &amp; Foreign Exchange Compliance</li>
+          <li>Anti-Money Laundering</li>
+          <li>Due Diligence</li>
+          <li>Corporate Law Compliance</li>
+          <li>NBFC Regulatory Compliance</li>
+        </ul>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon">&#128188;</div>
+        <div class="service-title">Corporate Services</div>
+        <ul class="service-items">
+          <li>Business Incorporation</li>
+          <li>Project Finance</li>
+          <li>Investment Advisory</li>
+          <li>Risk Management</li>
+          <li>Internal Controls Review</li>
+          <li>Management Consultancy</li>
+        </ul>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon">&#128196;</div>
+        <div class="service-title">Certifications</div>
+        <ul class="service-items">
+          <li>Statutory Certifications</li>
+          <li>Net Worth Certificates</li>
+          <li>Income &amp; Other Certifications</li>
+        </ul>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon">&#128274;</div>
+        <div class="service-title">Specialised Services</div>
+        <ul class="service-items">
+          <li>GST Special Audit (Sec. 66 CGST)</li>
+          <li>System Study &amp; IS Audit</li>
+          <li>Stock Brokers Internal Audit</li>
+          <li>Inventory Audit Engagements</li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- TEAM -->
+<section class="section" id="team">
+  <div class="section-inner">
+    <p class="section-label">Our professionals</p>
+    <h2 class="section-title">Partners &amp; team</h2>
+    <div class="section-divider"></div>
+    <div class="team-grid">
+
+      <div class="team-card">
+        <div class="team-card-top">
+          <div class="team-avatar">RK</div>
+          <div class="team-name">CA Rakesh Kapoor</div>
+          <div class="team-qual">B.Com (Hons), FCA, ISA (ICAI)<br>Founder &amp; Managing Partner</div>
+        </div>
+        <div class="team-body">
+          <p class="team-exp">Over 15 years of experience in Statutory Audits, Taxation, Management Consultancy, Internal Audits, System Study, Tax Audits, and FEMA compliance. Holds post-qualification courses from ICAI in Concurrent Audit of Banks, Financial Market &amp; Securities Laws, Information System Audit (ISA), and Internal Audit of Stock Brokers.</p>
+          <div class="team-tags">
+            <span class="tag">Statutory Audit</span>
+            <span class="tag">IS Audit</span>
+            <span class="tag">FEMA</span>
+            <span class="tag">Tax Audit</span>
+            <span class="tag">Bank Audit</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="team-card">
+        <div class="team-card-top">
+          <div class="team-avatar">DD</div>
+          <div class="team-name">CA Dharmendra Darji</div>
+          <div class="team-qual">B.Com, FCA<br>Partner</div>
+        </div>
+        <div class="team-body">
+          <p class="team-exp">Over 17 years of experience handling corporate and non-corporate clients across audit, accountancy, consultancy, project finance, and direct &amp; indirect taxes. Holds ICAI certificates in FEMA and Anti-Money Laundering Laws Specialist. Associated with Statutory and Concurrent Bank Audits.</p>
+          <div class="team-tags">
+            <span class="tag">Direct Tax</span>
+            <span class="tag">GST</span>
+            <span class="tag">FEMA</span>
+            <span class="tag">AML</span>
+            <span class="tag">Project Finance</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="team-card staff">
+        <div class="team-card-top">
+          <div class="team-avatar">SS</div>
+          <div class="team-name">CA Sakshi Singhal</div>
+          <div class="team-qual">ACA &nbsp;&middot;&nbsp; Qualified Chartered Accountant</div>
+        </div>
+        <div class="team-body">
+          <p class="team-exp">Qualified Chartered Accountant supporting the firm's audit and compliance practice, with experience in assurance, statutory audits, and direct tax engagements.</p>
+          <div class="team-tags">
+            <span class="tag">Audit</span>
+            <span class="tag">Compliance</span>
+            <span class="tag">Taxation</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="section contact-bg" id="contact">
+  <div class="section-inner">
+    <p class="section-label" style="color:var(--gold-light)">Reach us</p>
+    <h2 class="section-title" style="color:var(--white)">Contact us</h2>
+    <div class="section-divider" style="background:var(--gold)"></div>
+    <div class="contact-grid">
+
+      <div class="contact-card">
+        <span class="contact-badge">Head Office &mdash; Mumbai</span>
+        <div class="contact-office">Mumbai</div>
+        <div class="contact-item">
+          <svg class="c-icon" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z" clip-rule="evenodd"/></svg>
+          <div class="contact-item-text">1125, Lower Ground, Rustomzee Eaze Zone,<br>Goregaon Mulund Link Road,<br>Malad West, Mumbai &ndash; 400 064</div>
+        </div>
+        <div class="contact-item">
+          <svg class="c-icon" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"/></svg>
+          <div class="contact-item-text">
+            <a href="tel:+919833325625">+91 98333 25625</a><br>
+            <a href="tel:+919930443113">+91 99304 43113</a><br>
+            <a href="tel:02247833286">022-47833286</a>
+          </div>
+        </div>
+        <div class="contact-item">
+          <svg class="c-icon" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path d="M2.003 5.884L10 9.882l7.997-3.998A2 2 0 0016 4H4a2 2 0 00-1.997 1.884z"/><path d="M18 8.118l-8 4-8-4V14a2 2 0 002 2h12a2 2 0 002-2V8.118z"/></svg>
+          <div class="contact-item-text">
+            <a href="mailto:office@rskapoor.in">office@rskapoor.in</a><br>
+            <a href="mailto:rakesh.kapoor@icai.org">rakesh.kapoor@icai.org</a>
+          </div>
+        </div>
+        <div class="contact-item">
+          <svg class="c-icon" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" d="M4.083 9h1.946c.089-1.546.383-2.97.837-4.118A6.004 6.004 0 004.083 9zM10 2a8 8 0 100 16A8 8 0 0010 2zm0 2c-.076 0-.232.032-.465.262-.238.234-.497.623-.737 1.182-.389.907-.673 2.142-.766 3.556h3.936c-.093-1.414-.377-2.649-.766-3.556-.24-.56-.5-.948-.737-1.182C10.232 4.032 10.076 4 10 4zm3.971 5c-.089-1.546-.383-2.97-.837-4.118A6.004 6.004 0 0115.917 9h-1.946zm-2.003 2H8.032c.093 1.414.377 2.649.766 3.556.24.56.5.948.737 1.182.233.23.389.262.465.262.076 0 .232-.032.465-.262.238-.234.498-.623.737-1.182.389-.907.673-2.142.766-3.556zm1.166 4.118c.454-1.147.748-2.572.837-4.118h1.946a6.004 6.004 0 01-2.783 4.118zm-6.268 0C6.412 13.97 6.118 12.546 6.03 11H4.083a6.004 6.004 0 002.783 4.118z" clip-rule="evenodd"/></svg>
+          <div class="contact-item-text"><a href="http://www.rskapoor.in" target="_blank">www.rskapoor.in</a></div>
+        </div>
+      </div>
+
+      <div style="display:flex;flex-direction:column;gap:16px">
+        <div class="contact-card">
+          <span class="contact-badge">Branch Office &mdash; Jaipur</span>
+          <div class="contact-office">Jaipur</div>
+          <div class="contact-item">
+            <svg class="c-icon" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z" clip-rule="evenodd"/></svg>
+            <div class="contact-item-text">802, 1st Floor, Rudrashrey,<br>Devi Nagar, New Sanganer Road,<br>Sodala, Jaipur &ndash; 302 019</div>
+          </div>
+          <div class="contact-item">
+            <svg class="c-icon" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"/></svg>
+            <div class="contact-item-text"><a href="tel:+918112262068">+91 81122 62068</a></div>
+          </div>
+        </div>
+
+        <div class="contact-card" style="flex:1">
+          <span class="contact-badge">Professional memberships</span>
+          <div style="display:flex;flex-direction:column;gap:10px;margin-top:4px">
+            <div style="display:flex;gap:10px;align-items:center">
+              <div style="width:6px;height:6px;border-radius:50%;background:var(--gold);flex-shrink:0"></div>
+              <span style="font-size:13px;color:rgba(255,255,255,0.7)">The Institute of Chartered Accountants of India (ICAI)</span>
+            </div>
+            <div style="display:flex;gap:10px;align-items:center">
+              <div style="width:6px;height:6px;border-radius:50%;background:rgba(184,150,46,0.5);flex-shrink:0"></div>
+              <span style="font-size:13px;color:rgba(255,255,255,0.7)">FRN: 0326369E &nbsp;&middot;&nbsp; UCN: 0890559</span>
+            </div>
+          </div>
+          <div style="margin-top:22px;padding-top:16px;border-top:1px solid rgba(255,255,255,0.1)">
+            <p style="font-size:12px;color:rgba(255,255,255,0.38);line-height:1.7">This website is maintained in accordance with the Website Guidelines issued by the Council of the Institute of Chartered Accountants of India and the provisions of the Chartered Accountants Act, 1949.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- FRN STRIP -->
+<div class="frn-strip">
+  Firm Registration No. (FRN): 0326369E &nbsp;&nbsp;&middot;&nbsp;&nbsp; UCN: 0890559 &nbsp;&nbsp;&middot;&nbsp;&nbsp; Members of The Institute of Chartered Accountants of India (ICAI)
+</div>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-inner">
+    <span class="footer-text">&copy; 2025 Rakesh S Kapoor &amp; Co., Chartered Accountants. All rights reserved.</span>
+    <div class="footer-links">
+      <a href="http://www.rskapoor.in">rskapoor.in</a>
+      <a href="https://www.icai.org" target="_blank" rel="noopener">ICAI</a>
+      <a href="mailto:office@rskapoor.in">Email us</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // Smooth scroll for nav links
+  document.querySelectorAll('a[href^="#"]').forEach(function(a){
+    a.addEventListener('click',function(e){
+      var target=document.querySelector(this.getAttribute('href'));
+      if(target){e.preventDefault();target.scrollIntoView({behavior:'smooth',block:'start'})}
+    });
+  });
+
+  // Active nav highlight on scroll
+  var sections=document.querySelectorAll('section[id]');
+  var navLinks=document.querySelectorAll('nav a');
+  window.addEventListener('scroll',function(){
+    var scrollY=window.pageYOffset;
+    sections.forEach(function(sec){
+      var top=sec.offsetTop-100;
+      var bottom=top+sec.offsetHeight;
+      if(scrollY>=top&&scrollY<bottom){
+        navLinks.forEach(function(a){a.classList.remove('active')});
+        var link=document.querySelector('nav a[href="#'+sec.id+'"]');
+        if(link)link.classList.add('active');
+      }
+    });
+  });
+</script>
+</body>
+</html>
